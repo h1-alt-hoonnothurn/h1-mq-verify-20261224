@@ -4,6 +4,7 @@ queue_rules:
     batch_max_wait_time: 30 seconds
     queue_conditions:
       - base = main
+      - "#approved-reviews-by>=1"
     merge_conditions:
       - check-success = never-issued-check
 pull_request_rules:
